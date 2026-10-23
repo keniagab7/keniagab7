@@ -9,7 +9,6 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Full_Stack-00FF9C?style=for-the-badge&labelColor=0d1117" />
   <img src="https://img.shields.io/badge/El_Salvador-00FF9C?style=for-the-badge&labelColor=0d1117&logo=googlemaps&logoColor=00FF9C" />
-  <img src="https://komarev.com/ghpvc/?username=keniagab7&style=for-the-badge&color=00FF9C&labelColor=0d1117&label=VISITAS" />
 </p>
 
 <p align="center">
@@ -34,11 +33,6 @@
 </p>
 
 <br>
-
-## 📊 Estadísticas de GitHub
-<p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=keniagab7&show_icons=true&theme=radical&hide_border=true&count_private=true" width="60%"/>
-</p>
 
 ## 📫 Contacto
 <p align="center">
