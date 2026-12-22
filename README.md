@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Full_Stack-00FF9C?style=for-the-badge&labelColor=0d1117" />
+  <img src="https://img.shields.io/badge/Software_Developer-00FF9C?style=for-the-badge&labelColor=0d1117" />
   <img src="https://img.shields.io/badge/El_Salvador-00FF9C?style=for-the-badge&labelColor=0d1117&logo=googlemaps&logoColor=00FF9C" />
 </p>
 
